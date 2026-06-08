@@ -1,0 +1,9 @@
+C:\Users\admin\Documents\Codex\2026-06-08\student-result-management-system-using-core\src\main\java\com\srms\Main.java
+C:\Users\admin\Documents\Codex\2026-06-08\student-result-management-system-using-core\src\main\java\com\srms\config\DBConnection.java
+C:\Users\admin\Documents\Codex\2026-06-08\student-result-management-system-using-core\src\main\java\com\srms\dao\ResultDAO.java
+C:\Users\admin\Documents\Codex\2026-06-08\student-result-management-system-using-core\src\main\java\com\srms\dao\StudentDAO.java
+C:\Users\admin\Documents\Codex\2026-06-08\student-result-management-system-using-core\src\main\java\com\srms\exception\SRMSException.java
+C:\Users\admin\Documents\Codex\2026-06-08\student-result-management-system-using-core\src\main\java\com\srms\model\Result.java
+C:\Users\admin\Documents\Codex\2026-06-08\student-result-management-system-using-core\src\main\java\com\srms\model\Student.java
+C:\Users\admin\Documents\Codex\2026-06-08\student-result-management-system-using-core\src\main\java\com\srms\service\ReportService.java
+C:\Users\admin\Documents\Codex\2026-06-08\student-result-management-system-using-core\src\main\java\com\srms\util\InputUtil.java
